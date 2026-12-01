@@ -2,7 +2,7 @@
 
 **_**As there were no publicly available raw datasets for open-pit copper mine operations, synthetic data for an open-pit copper mine was generated using generative artificial intelligence.**_
 
-**_**Nevertheless, it should be noted that all SQL data extraction, cleaning, transformation, and analysis presented here are entirely my own work.**_
+**_**Nevertheless, it should be noted that all SQL data extraction, cleaning, transformation, and analysis, as well as Power BI visualisations presented here are entirely my own work.**_
 
 ## Executive Summary
 
